@@ -9,14 +9,20 @@
         list-style: none;
         padding: 0px;
       }
+
+      .checked {
+        text-decoration: line-through;
+      }
     </style>
     <script type="module" src="/dest/script.js"></script>
   </head>
   <body>
-    <ul id="list"></ul>
-    <form type="text" id="new-task-form">
-      <input type="submit" id="new-task-title" />
-      <button type="submit">Add</button>
-    </form>
+    <section id="controls">
+      <input type="text" id="todo-text" />
+      <button type="button" id="todo-add">submit</button>
+    </section>
+    <section id="todo-list-container">
+      <ul id="todo-list"></ul>
+    </section>
   </body>
 </html>
